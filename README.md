@@ -1,0 +1,2 @@
+# coding-camp-showcase-minutes
+青少年编程夏令营项目展示会创意纪要全栈系统——前端展示学生Scratch与Python作品，后端处理导师点评与小组讨论，pyannote区分各项目组，Whisper转写技术点评与改进建议，OpenAI为每个项目生成温暖鼓励的评语，邮件发送家长
